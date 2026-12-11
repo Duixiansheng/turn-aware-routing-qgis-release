@@ -1,0 +1,15 @@
+[general]
+name=Turn-Aware Routing
+description=Find least-cost paths with turn restrictions on local road networks.
+about=Routes over directed line features using explicit junction IDs and an optional table of prohibited or penalized turns. Returns ordered route segments and cumulative costs. Runs locally with no external dependencies.
+version=0.1.0
+qgisMinimumVersion=3.44
+author=Duixiansheng
+email=yuzh27@outlook.com
+homepage=https://github.com/Duixiansheng/turn-aware-routing-qgis-release
+repository=https://github.com/Duixiansheng/turn-aware-routing-qgis-release
+tracker=https://github.com/Duixiansheng/turn-aware-routing-qgis-release/issues
+hasProcessingProvider=yes
+experimental=True
+tags=network analysis,routing,turn restrictions
+

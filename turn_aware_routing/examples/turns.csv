@@ -1,0 +1,3 @@
+in_road,out_road,penalty
+direct,exit,
+approach,exit,3
